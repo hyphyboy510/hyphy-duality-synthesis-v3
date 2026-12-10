@@ -1,0 +1,8 @@
+name = "hyphy-duality-synthesis-v3"
+main = "src/index.ts"
+compatibility_date = "2026-12-09"
+
+[[workflows]]
+name = "synthesis-sale"
+binding = "SYNTHESIS_WORKFLOW"
+class_name = "SynthesisSaleWorkflow"
